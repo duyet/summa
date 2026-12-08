@@ -83,7 +83,7 @@ anyhow = "1"
 thiserror = "2"
 
 # File utilities
-walkdir = "2"
+walkdir = "3"
 dotenvy = "0.15"
 regex = "1"
 dirs = "7"
